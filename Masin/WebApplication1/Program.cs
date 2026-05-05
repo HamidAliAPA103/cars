@@ -8,10 +8,11 @@ namespace WebApplication1
             builder.Services.AddControllersWithViews();
             var app = builder.Build();
 
+          
+
             app.MapControllerRoute(
-                name: "default",
-                pattern:"{controller=Home}/{actions=Index}/{Id?}"
-                );
+               name: "default",
+               pattern: "{controller=Home}/{action=Index}/{id?}");
 
             app.Run();
         }

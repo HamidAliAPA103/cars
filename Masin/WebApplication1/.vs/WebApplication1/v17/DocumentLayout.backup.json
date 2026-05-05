@@ -1,18 +1,46 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\Masin\\WebApplication1\\",
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\masin\\webapplication1\\models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\views\\car\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:views\\car\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\masin\\webapplication1\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:controllers\\carcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\classtime.pc_6_213_5\\desktop\\masin\\webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\models\\violation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:models\\violation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:models\\fine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\controllers\\finecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:controllers\\finecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|c:\\users\\asus\\desktop\\cars\\masin\\webapplication1\\controllers\\violationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D727D0FF-7299-45EE-9C5E-FEDDE36B378B}|WebApplication1.csproj|solutionrelative:controllers\\violationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,43 +50,132 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Fine.cs",
-              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\Masin\\WebApplication1\\Models\\Fine.cs",
-              "RelativeDocumentMoniker": "Models\\Fine.cs",
-              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\Masin\\WebApplication1\\Models\\Fine.cs*",
-              "RelativeToolTip": "Models\\Fine.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T08:03:06.84Z",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Views\\Home\\Index.cshtml*",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-05T20:47:08.228Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:53:38.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Views\\Car\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Car\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Views\\Car\\Index.cshtml*",
+              "RelativeToolTip": "Views\\Car\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-05T08:22:08.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ViolationController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Controllers\\ViolationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ViolationController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Controllers\\ViolationController.cs",
+              "RelativeToolTip": "Controllers\\ViolationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:11:37.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FineController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Controllers\\FineController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FineController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Controllers\\FineController.cs",
+              "RelativeToolTip": "Controllers\\FineController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:09:11.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Controllers\\CarController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CarController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Controllers\\CarController.cs",
+              "RelativeToolTip": "Controllers\\CarController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:08:23.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Car.cs",
-              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\Masin\\WebApplication1\\Models\\Car.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Models\\Car.cs",
               "RelativeDocumentMoniker": "Models\\Car.cs",
-              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\Masin\\WebApplication1\\Models\\Car.cs*",
-              "RelativeToolTip": "Models\\Car.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Models\\Car.cs",
+              "RelativeToolTip": "Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-05T07:57:25.886Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Violation.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Models\\Violation.cs",
+              "RelativeDocumentMoniker": "Models\\Violation.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Models\\Violation.cs",
+              "RelativeToolTip": "Models\\Violation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:06:33.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Fine.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Models\\Fine.cs",
+              "RelativeDocumentMoniker": "Models\\Fine.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Models\\Fine.cs",
+              "RelativeToolTip": "Models\\Fine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:03:06.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\Masin\\WebApplication1\\Controllers\\HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\Classtime.PC_6_213_5\\Desktop\\Masin\\WebApplication1\\Controllers\\HomeController.cs*",
-              "RelativeToolTip": "Controllers\\HomeController.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\cars\\Masin\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-05T07:54:46.792Z",
               "EditorCaption": ""

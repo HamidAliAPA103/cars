@@ -1,5 +1,67 @@
-﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
-@{
-}
+﻿@using WebApplication1.Models
+@model List<Car>
+
+<div class="container py-4">
+    <div class="d-flex align-items-center justify-content-between mb-4">
+        <h4 class="mb-0 fw-500">Avtomobil siyahısı</h4>
+        <span class="badge rounded-pill bg-light text-secondary border">@Model.Count avtomobil</span>
+    </div>
+
+    <table class="table align-middle">
+        <thead class="border-bottom border-2">
+            <tr class="text-uppercase text-muted" style="font-size:12px; letter-spacing:.05em;">
+                <th>#</th>
+                <th>Model / İl</th>
+                <th>Sahibi</th>
+                <th>Pasport</th>
+                <th>Yanacaq</th>
+                <th>Xal</th>
+                <th>Sərnişin</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Car car in Model)
+            {
+                var fuelColor = car.Fuel > 60 ? "#1D9E75" : car.Fuel > 30 ? "#BA7517" : "#E24B4A";
+                var stars = new string('★', car.Point / 20) + new string('☆', 5 - car.Point / 20);
+
+                <tr class="border-bottom">
+                    <td>
+                        <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-light border text-muted"
+                              style="width:28px;height:28px;font-size:12px;">@car.Id</span>
+                    </td>
+                    <td>
+                        <div class="fw-500">@car.Models</div>
+                        <div class="text-muted" style="font-size:12px;">@car.Year</div>
+                    </td>
+                    <td>@car.OwnerName</td>
+                    <td>
+                        <span class="badge rounded-pill"
+                              style="background:#E6F1FB;color:#0C447C;border:0.5px solid #B5D4F4;font-weight:400;">
+                            @car.Passport
+                        </span>
+                    </td>
+                    <td style="min-width:120px;">
+                        <div class="d-flex align-items-center gap-2">
+                            <div class="progress flex-grow-1" style="height:6px;">
+                                <div class="progress-bar" style="width:@car.Fuel%;background:@fuelColor;"></div>
+                            </div>
+                            <span class="text-muted" style="font-size:12px;min-width:28px;">@car.Fuel%</span>
+                        </div>
+                    </td>
+                    <td style="color:#BA7517;">@stars</td>
+                    <td>
+                        <div class="d-flex align-items-center gap-1">
+                            @for (int i = 0; i < 7; i++)
+                            {
+                                <span class="rounded-circle d-inline-block"
+                                      style="width:8px;height:8px;background:@(i < car.PassengerCount ? "#1D9E75" : "#dee2e6");"></span>
+                            }
+                            <span class="text-muted ms-1" style="font-size:12px;">@car.PassengerCount</span>
+                        </div>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
